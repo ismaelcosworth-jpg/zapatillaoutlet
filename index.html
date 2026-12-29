@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ZapatillaOutlet: outlet online de zapatillas de running, casual y basket con descuentos de hasta el 50 %. Originales, envío en 24-48 h y devoluciones en 30 días.">
+  <meta name="theme-color" content="#ff5a36">
+  <title>ZapatillaOutlet · Outlet de zapatillas con hasta −50 %</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff5a36'/%3E%3Ctext x='32' y='45' font-family='Arial,sans-serif' font-size='38' font-weight='800' text-anchor='middle' fill='%23fff'%3EZ%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="#inicio" aria-label="ZapatillaOutlet, ir al inicio">
+        <span class="logo-mark" aria-hidden="true">Z</span>
+        Zapatilla<span class="logo-accent">Outlet</span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#catalogo" data-sort="discount">Ofertas</a>
+        <a href="#ventajas">Ventajas</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+        <button class="cart-btn" id="openCart" type="button" aria-label="Abrir cesta de la compra">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-label">Cesta</span>
+          <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Rebajas de temporada · hasta −50 %</p>
+          <h1>Las zapas que quieres, <em>precio de outlet</em>.</h1>
+          <p class="lede">Running, casual y basket de las mejores marcas con descuentos reales de hasta el 50 %. 100 % originales, envío en 24-48 h y devoluciones gratis durante 30 días.</p>
+          <div class="hero-cta">
+            <a class="btn btn-brand" href="#catalogo" data-sort="discount">Ver ofertas</a>
+            <a class="btn btn-ghost" href="#catalogo">Explorar catálogo</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>+12.000</strong><span>pares vendidos</span></div>
+            <div class="stat"><strong>4,8/5</strong><span>valoración media</span></div>
+            <div class="stat"><strong>24-48 h</strong><span>de entrega</span></div>
+          </div>
+        </div>
+        <div class="hero-art" id="heroArt" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="brands" aria-label="Marcas disponibles">
+      <div class="container brands-inner">
+        <span class="brands-title">Marcas originales</span>
+        <ul class="brand-list">
+          <li>Nike</li>
+          <li>adidas</li>
+          <li>New Balance</li>
+          <li>Asics</li>
+          <li>Puma</li>
+          <li>Vans</li>
+          <li>Converse</li>
+          <li>Reebok</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="benefits" id="ventajas">
+      <div class="container">
+        <div class="benefits-grid">
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v10H3z"/><path d="M14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </span>
+            <div>
+              <h3>Envío gratis desde 60 €</h3>
+              <p>Recíbelo en 24-48 h en península.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
+            </span>
+            <div>
+              <h3>Devoluciones en 30 días</h3>
+              <p>Cambios y devoluciones sin complicaciones.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v6c0 4.4 3 7.5 7 9 4-1.5 7-4.6 7-9V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <h3>100 % originales</h3>
+              <p>Producto sellado con garantía de marca.</p>
+            </div>
+          </article>
+          <article class="benefit">
+            <span class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>
+            </span>
+            <div>
+              <h3>Pago 100 % seguro</h3>
+              <p>Tarjeta, Bizum o transferencia cifrada.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalogo">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Catálogo</p>
+            <h2>Las rebajas que buscas</h2>
+          </div>
+          <p class="section-sub">Filtra por categoría, busca tu modelo favorito y elige tu talla. Sin sorpresas: el precio que ves es el que pagas.</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="chips" id="categoryChips" role="group" aria-label="Filtrar por categoría">
+            <button class="chip active" type="button" data-category="all" aria-pressed="true">Todos</button>
+            <button class="chip" type="button" data-category="running" aria-pressed="false">Running</button>
+            <button class="chip" type="button" data-category="casual" aria-pressed="false">Casual</button>
+            <button class="chip" type="button" data-category="basket" aria-pressed="false">Basket</button>
+          </div>
+
+          <div class="toolbar-right">
+            <label class="search">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.35-4.35"/></svg>
+              <input type="search" id="searchInput" placeholder="Buscar marca o modelo…" aria-label="Buscar zapatillas" autocomplete="off">
+            </label>
+            <label class="sort">
+              <span class="sr-only">Ordenar por</span>
+              <select id="sortSelect" aria-label="Ordenar por">
+                <option value="relevance">Relevancia</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="discount">Mayor descuento</option>
+                <option value="rating">Mejor valoradas</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <div class="empty" id="emptyState" hidden>
+          <h3>Sin resultados</h3>
+          <p>No hemos encontrado zapatillas con esos filtros. Prueba con otra categoría o búsqueda.</p>
+          <button class="btn btn-ghost" id="clearFilters" type="button">Quitar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <div class="news-card">
+          <div>
+            <h2>−10 % en tu primera compra</h2>
+            <p>Suscríbete y recibe las ofertas antes que nadie. Sin spam, solo zapatillas.</p>
+          </div>
+          <form class="news-form" id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="tu@email.com" aria-label="Correo electrónico" required>
+            <button class="btn btn-brand" type="submit">Quiero mi cupón</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo logo-light" href="#inicio">
+          <span class="logo-mark" aria-hidden="true">Z</span>
+          Zapatilla<span class="logo-accent">Outlet</span>
+        </a>
+        <p>Outlet de zapatillas 100 % originales. Running, casual y basket con hasta un 50 % de descuento.</p>
+      </div>
+      <div>
+        <h3>Tienda</h3>
+        <ul>
+          <li><a href="#catalogo">Catálogo</a></li>
+          <li><a href="#catalogo" data-sort="discount">Ofertas</a></li>
+          <li><a href="#catalogo" data-category-link="running">Running</a></li>
+          <li><a href="#catalogo" data-category-link="casual">Casual</a></li>
+          <li><a href="#catalogo" data-category-link="basket">Basket</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Ayuda</h3>
+        <ul>
+          <li><a href="#ventajas">Ventajas</a></li>
+          <li><a href="#catalogo" data-demo>Envíos y devoluciones</a></li>
+          <li><a href="#catalogo" data-demo>Guía de tallas</a></li>
+          <li><a href="#catalogo" data-demo>Preguntas frecuentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <ul>
+          <li><a href="mailto:hola@zapatillaoutlet.es">hola@zapatillaoutlet.es</a></li>
+          <li>L–V · 9:00–18:00</li>
+          <li>Madrid, España</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> ZapatillaOutlet. Tienda de demostración.</p>
+      <p>Hecho con HTML, CSS y JavaScript.</p>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Tu cesta de la compra">
+    <div class="cart-head">
+      <h2>Tu cesta <span class="cart-count-pill" id="cartCountPill">0 artículos</span></h2>
+      <button class="cart-close" id="closeCart" type="button" aria-label="Cerrar cesta">✕</button>
+    </div>
+    <div class="ship-box">
+      <p class="ship-text" id="shipText"></p>
+      <div class="ship-track"><div class="ship-fill" id="shipFill"></div></div>
+    </div>
+    <ul class="cart-items" id="cartItems"></ul>
+    <div class="cart-empty" id="cartEmpty" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+      <h3>Tu cesta está vacía</h3>
+      <p>Dale un vistazo al catálogo y encuentra tu próxima talla.</p>
+      <button class="btn btn-dark" id="cartEmptyBtn" type="button">Ver catálogo</button>
+    </div>
+    <div class="cart-foot">
+      <div class="cart-total-row"><span>Subtotal</span><strong id="cartSubtotal">0,00 €</strong></div>
+      <p class="cart-note">Impuestos incluidos. Envío calculado al finalizar.</p>
+      <button class="btn btn-brand btn-block" id="checkoutBtn" type="button" disabled>Finalizar compra</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
