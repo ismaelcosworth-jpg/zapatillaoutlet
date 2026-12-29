@@ -1,0 +1,13 @@
+{
+  "name": "ZapatillaOutlet",
+  "avoid": [],
+  "domains": [],
+  "colors": ["#ff5a36"],
+  "palette": {
+    "bg": "#F7F4EC",
+    "dark": "#101114",
+    "accent": "#D9FF3F",
+    "accent-2": "#2B3BFF",
+    "accent-3": "#FF4D6D"
+  }
+}
