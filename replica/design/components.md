@@ -1,26 +1,26 @@
 # Componentes — ZapatillaOutlet landing
 
 ## Button
-- variants: primary (lima 3D), dark (negro 3D), ghost (crema con borde), outline-dark (borde tinta sobre lima)
+- variants: primary (rojo 3D), dark (azul marino 3D), ghost (blanco con borde), outline-light (borde blanco sobre rojo)
 - sizes: sm 40px, md 48px, lg 56px
 - states: default, hover (lift -2px), active (press +4px), focus-visible (2px ring accent-2), disabled (opacity .5)
 - tokens: accent/on-accent, dark/text-on-dark, radius pill, font sm/700
 - a11y: `<a>` o `<button>` reales, foco visible, etiqueta clara
 
 ## Logo
-- mark: cubo redondeado 3D con `ZO` lime sobre tinta
+- mark: cubo redondeado 3D con `ZO` blanco sobre rojo
 - wordmark: Space Grotesk 700, `Outlet` en color de acento según fondo
 - estados: default, hover (lift del cubo), focus-visible
 
 ## Style card
-- variants: samba (azul), gazelle (coral), nike (tinta + lima)
+- variants: samba (azul), gazelle (rojo), nike (azul marino + rojo)
 - estructura: número + chip, visual SVG local, título, descripción, tags
 - estados: default, hover (lift -8px, rotación sutil), focus-within
 - a11y: `<article>`, título `<h3>`, imagen con alt descriptivo
 
 ## Value card
 - fondo oscuro con borde interior y base 3D
-- icono 3D en tile de 64px con gradiente (lima, azul, coral, naranja)
+- icono 3D en tile de 64px con gradiente (rojo, azul, rojo brillante, azul cielo)
 - estados: default, hover (lift -6px)
 - a11y: icono `aria-hidden`, texto real en `<h3>` y `<p>`
 

@@ -12,14 +12,18 @@
 ## Paleta (roles replica-design)
 | Rol | Valor | Uso |
 | --- | --- | --- |
-| bg | `#F7F4EC` | Fondo crema de la landing |
-| dark | `#101114` | Secciones oscuras, footer, tarjeta hero |
-| text | `#101114` | Texto principal sobre claro |
-| text-muted | `#565A64` | Texto secundario sobre claro |
-| text-on-dark | `#F7F4EC` | Texto sobre oscuro |
-| accent | `#D9FF3F` | Lima eléctrico: CTA principal, focos, chips |
-| accent-2 | `#2B3BFF` | Azul eléctrico: tarjeta Samba, enlaces, acentos |
-| accent-3 | `#FF4D6D` | Coral: tarjeta Gazelle, acentos cálidos |
+| bg | `#FFFFFF` | Fondo blanco de la landing |
+| surface-alt | `#EEF4FF` | Azul hielo muy claro para bloques y tarjetas claras |
+| dark | `#0B1535` | Azul marino: secciones oscuras, footer, tarjetas |
+| text | `#0B1535` | Texto principal sobre claro |
+| text-muted | `#4B5670` | Texto secundario sobre claro |
+| text-on-dark | `#FFFFFF` | Texto sobre oscuro |
+| accent | `#C81E3A` | Rojo principal: CTA, focos, chips y acentos |
+| accent-edge | `#9E1522` | Rojo profundo para bordes y sombras 3D |
+| accent-on-dark | `#FF8A96` | Rojo claro para texto y enlaces sobre azul marino |
+| accent-2 | `#1D4ED8` | Azul eléctrico: tarjeta Samba, enlaces, acentos |
+| accent-3 | `#D91F32` | Rojo brillante: tarjeta Gazelle y acentos |
+| accent-4 | `#60A5FA` | Azul cielo: iconos y detalles sobre oscuro |
 
 ## Logo
 - **Idea:** monograma `ZO` en un cubo redondeado con volumen, como una suela en primer plano.

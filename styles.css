@@ -72,11 +72,11 @@ ul {
 
 .values-section :focus-visible,
 .site-footer :focus-visible {
-  outline-color: var(--color-accent);
+  outline-color: var(--color-accent-on-dark);
 }
 
 .cta-card :focus-visible {
-  outline-color: var(--color-dark);
+  outline-color: var(--color-text-on-dark);
 }
 
 .skip-link {
@@ -87,7 +87,7 @@ ul {
   padding: 0.75rem 1rem;
   border-radius: var(--radius-pill);
   background: var(--color-dark);
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
   font-weight: 700;
   text-decoration: none;
   transform: translateY(-160%);
@@ -124,12 +124,11 @@ ul {
 }
 
 .eyebrow--light {
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
 }
 
 .eyebrow--on-accent {
   color: var(--color-on-accent);
-  opacity: 0.72;
 }
 
 .highlight {
@@ -193,7 +192,7 @@ ul {
 }
 
 .btn-primary {
-  background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent) 55%, white) 0%, var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 82%, black) 100%);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent) 88%, white) 0%, var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 82%, black) 100%);
   color: var(--color-on-accent);
   box-shadow: var(--shadow-button);
 }
@@ -208,7 +207,7 @@ ul {
 
 .btn-dark {
   background: linear-gradient(180deg, var(--color-dark-2), var(--color-dark));
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
   box-shadow: var(--shadow-button-dark);
 }
 
@@ -235,17 +234,17 @@ ul {
   box-shadow: 0 2px 0 rgba(255, 255, 255, 0.7) inset, 0 2px 0 var(--color-border), 0 8px 12px -8px rgba(16, 17, 20, 0.4);
 }
 
-.btn-outline-dark {
+.btn-outline-light {
   background: transparent;
-  color: var(--color-dark);
-  border: 2px solid var(--color-dark);
-  box-shadow: 0 5px 0 color-mix(in srgb, var(--color-dark) 38%, transparent);
+  color: var(--color-text-on-dark);
+  border: 2px solid var(--color-text-on-dark);
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--color-dark) 55%, transparent);
 }
 
-.btn-outline-dark:hover {
-  background: var(--color-dark);
+.btn-outline-light:hover {
+  background: var(--color-surface);
   color: var(--color-accent);
-  box-shadow: 0 7px 0 color-mix(in srgb, var(--color-dark) 65%, transparent);
+  box-shadow: 0 7px 0 color-mix(in srgb, var(--color-dark) 70%, transparent);
 }
 
 .btn-arrow {
@@ -291,7 +290,7 @@ ul {
 }
 
 .announcement a {
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
   font-weight: 700;
   text-decoration: none;
   white-space: nowrap;
@@ -346,7 +345,7 @@ ul {
   width: 42px;
   height: 42px;
   border-radius: 14px;
-  background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent) 55%, white), var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 82%, black));
+  background: linear-gradient(180deg, color-mix(in srgb, var(--color-accent) 88%, white), var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 82%, black));
   color: var(--color-on-accent);
   font-size: 0.95rem;
   font-weight: 700;
@@ -369,7 +368,7 @@ ul {
 }
 
 .logo--light .logo-word strong {
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
 }
 
 .main-nav {
@@ -517,8 +516,8 @@ ul {
   left: 42%;
   width: 240px;
   height: 240px;
-  opacity: 0.35;
-  background: color-mix(in srgb, var(--color-accent) 70%, transparent);
+  opacity: 0.45;
+  background: color-mix(in srgb, var(--color-accent-4) 70%, transparent);
 }
 
 .hero-grid {
@@ -745,8 +744,8 @@ ul {
   overflow: hidden;
   padding-block: 0.85rem;
   background: var(--color-dark);
-  color: var(--color-accent);
-  border-block: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
+  color: var(--color-accent-on-dark);
+  border-block: 1px solid color-mix(in srgb, var(--color-accent-on-dark) 28%, transparent);
   transform: rotate(-1.1deg) scale(1.02);
 }
 
@@ -773,16 +772,16 @@ ul {
 .marquee-track span::after {
   content: "✦";
   font-size: 0.55em;
-  color: var(--color-accent-3);
+  color: var(--color-accent-on-dark);
 }
 
 .marquee-track span:nth-child(even) {
   color: transparent;
-  -webkit-text-stroke: 1.5px var(--color-accent);
+  -webkit-text-stroke: 1.5px var(--color-accent-on-dark);
 }
 
 .marquee-track span:nth-child(even)::after {
-  color: var(--color-accent-3);
+  color: var(--color-accent-on-dark);
   -webkit-text-stroke: 0;
 }
 
@@ -912,7 +911,6 @@ ul {
   font-size: var(--text-sm);
   font-weight: 700;
   letter-spacing: 0.12em;
-  opacity: 0.76;
 }
 
 .style-chip {
@@ -987,7 +985,6 @@ ul {
 .style-body p {
   font-size: 0.98rem;
   line-height: 1.55;
-  opacity: 0.9;
 }
 
 .style-tags {
@@ -1111,19 +1108,19 @@ ul {
 
 .value-icon--lime {
   --icon-edge: color-mix(in srgb, var(--color-accent) 55%, black);
-  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent) 55%, white), var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 80%, black));
+  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent) 86%, white), var(--color-accent) 55%, color-mix(in srgb, var(--color-accent) 80%, black));
   color: var(--color-on-accent);
 }
 
 .value-icon--cobalt {
   --icon-edge: color-mix(in srgb, var(--color-accent-2) 42%, black);
-  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent-2) 62%, white), var(--color-accent-2) 58%, color-mix(in srgb, var(--color-accent-2) 68%, black));
+  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent-2) 86%, white), var(--color-accent-2) 58%, color-mix(in srgb, var(--color-accent-2) 68%, black));
   color: var(--color-on-accent-2);
 }
 
 .value-icon--pink {
   --icon-edge: color-mix(in srgb, var(--color-accent-3) 42%, black);
-  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent-3) 55%, white), var(--color-accent-3) 55%, color-mix(in srgb, var(--color-accent-3) 74%, black));
+  background: linear-gradient(160deg, color-mix(in srgb, var(--color-accent-3) 86%, white), var(--color-accent-3) 55%, color-mix(in srgb, var(--color-accent-3) 74%, black));
   color: var(--color-on-accent-3);
 }
 
@@ -1158,8 +1155,8 @@ ul {
   overflow: hidden;
   color: var(--color-on-accent);
   background:
-    radial-gradient(circle at 85% 18%, color-mix(in srgb, var(--color-surface) 40%, transparent), transparent 34%),
-    linear-gradient(145deg, color-mix(in srgb, var(--color-accent) 62%, white), var(--color-accent) 50%, color-mix(in srgb, var(--color-accent) 82%, black));
+    radial-gradient(circle at 85% 18%, color-mix(in srgb, var(--color-surface) 14%, transparent), transparent 28%),
+    linear-gradient(145deg, var(--color-accent-3), var(--color-accent) 50%, var(--color-accent-edge));
   box-shadow:
     0 3px 0 rgba(255, 255, 255, 0.55) inset,
     0 -12px 0 rgba(16, 17, 20, 0.14) inset,
@@ -1241,7 +1238,7 @@ ul {
   border-radius: 24px;
   transform: rotate(8deg);
   background: linear-gradient(160deg, color-mix(in srgb, var(--color-dark-2) 85%, white), var(--color-dark));
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
   font-family: var(--font-display);
   font-size: 1.6rem;
   font-weight: 700;
@@ -1297,7 +1294,7 @@ ul {
 }
 
 .footer-col a:hover {
-  color: var(--color-accent);
+  color: var(--color-accent-on-dark);
 }
 
 .footer-col .social-list {

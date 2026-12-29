@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Zapatilla urbana con rayas azul eléctrico, detalle lima y suela gum">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" role="img" aria-label="Zapatilla urbana con rayas azul eléctrico, detalles rojos y suela blanca y azul">
   <defs>
     <linearGradient id="upper" x1="120" y1="100" x2="580" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset=".55" stop-color="#F1EEE4"/>
-      <stop offset="1" stop-color="#C9C5B9"/>
+      <stop offset=".55" stop-color="#F4F7FF"/>
+      <stop offset="1" stop-color="#D5E1FA"/>
     </linearGradient>
     <linearGradient id="accent" x1="280" y1="150" x2="480" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#3C4CFF"/>
-      <stop offset="1" stop-color="#1824B8"/>
+      <stop offset="0" stop-color="#1D4ED8"/>
+      <stop offset="1" stop-color="#0E2F9E"/>
     </linearGradient>
     <linearGradient id="gum" x1="60" y1="255" x2="660" y2="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#E0A76B"/>
-      <stop offset=".5" stop-color="#B97A42"/>
-      <stop offset="1" stop-color="#875026"/>
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".5" stop-color="#DCE7FF"/>
+      <stop offset="1" stop-color="#A9BDE8"/>
     </linearGradient>
     <linearGradient id="sole" x1="80" y1="300" x2="660" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2A2D35"/>
-      <stop offset="1" stop-color="#08090B"/>
+      <stop offset="0" stop-color="#14224A"/>
+      <stop offset="1" stop-color="#050A1F"/>
     </linearGradient>
     <linearGradient id="tongue" x1="320" y1="90" x2="430" y2="190" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFFFFF"/>
-      <stop offset="1" stop-color="#D8D4C8"/>
+      <stop offset="1" stop-color="#DCE7FF"/>
     </linearGradient>
     <linearGradient id="shine" x1="160" y1="120" x2="520" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFF" stop-opacity=".55"/>
@@ -51,19 +51,19 @@
       <path d="M262 306 L344 166 L376 162 L296 306Z" fill="url(#accent)"/>
       <path d="M302 306 L384 168 L416 166 L336 306Z" fill="url(#accent)"/>
       <path d="M342 306 L424 174 L456 176 L376 306Z" fill="url(#accent)"/>
-      <path d="M84 292 C80 264 90 236 114 216 L152 246 C132 262 126 282 130 306 L90 306Z" fill="#D9FF3F"/>
-      <path d="M170 158 C188 126 226 106 270 108 L306 112 L296 144 C266 140 238 146 216 160 L192 176Z" fill="#111318" fill-opacity=".92"/>
+      <path d="M84 292 C80 264 90 236 114 216 L152 246 C132 262 126 282 130 306 L90 306Z" fill="#D91F32"/>
+      <path d="M170 158 C188 126 226 106 270 108 L306 112 L296 144 C266 140 238 146 216 160 L192 176Z" fill="#0B1535" fill-opacity=".92"/>
       <path d="M540 214 C600 224 640 248 656 276 C664 290 656 304 636 306 L470 306 C512 280 532 248 540 214Z" fill="#FFF" fill-opacity=".34"/>
       <path d="M180 140 C210 120 250 118 286 128 C310 134 336 136 366 128" fill="none" stroke="url(#shine)" stroke-width="10" stroke-linecap="round"/>
       <path d="M0 286 L720 286 L720 320 L0 320Z" fill="url(#shade)"/>
-      <path d="M220 214 C280 204 360 206 440 220" fill="none" stroke="#111" stroke-opacity=".12" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
-      <circle cx="566" cy="248" r="3.5" fill="#111" fill-opacity=".38"/>
-      <circle cx="590" cy="258" r="3.5" fill="#111" fill-opacity=".38"/>
-      <circle cx="614" cy="270" r="3.5" fill="#111" fill-opacity=".38"/>
+      <path d="M220 214 C280 204 360 206 440 220" fill="none" stroke="#0B1535" stroke-opacity=".12" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round"/>
+      <circle cx="566" cy="248" r="3.5" fill="#0B1535" fill-opacity=".38"/>
+      <circle cx="590" cy="258" r="3.5" fill="#0B1535" fill-opacity=".38"/>
+      <circle cx="614" cy="270" r="3.5" fill="#0B1535" fill-opacity=".38"/>
     </g>
-    <path d="M300 118 C326 94 368 90 400 108 L436 128 C446 134 446 148 438 154 L400 178 C370 196 336 192 312 178 C296 168 292 138 300 118Z" fill="url(#tongue)" stroke="#C9C5B9" stroke-width="2"/>
+    <path d="M300 118 C326 94 368 90 400 108 L436 128 C446 134 446 148 438 154 L400 178 C370 196 336 192 312 178 C296 168 292 138 300 118Z" fill="url(#tongue)" stroke="#D5E1FA" stroke-width="2"/>
     <g stroke-linecap="round">
-      <g stroke="#0B0C0F" stroke-opacity=".18" stroke-width="11">
+      <g stroke="#0B1535" stroke-opacity=".18" stroke-width="11">
         <path d="M320 121 L370 107"/>
         <path d="M331 139 L386 121"/>
         <path d="M345 156 L400 137"/>
@@ -76,7 +76,7 @@
         <path d="M361 172 L416 151"/>
       </g>
     </g>
-    <rect x="362" y="102" width="38" height="20" rx="6" transform="rotate(-20 362 102)" fill="#D9FF3F"/>
+    <rect x="362" y="102" width="38" height="20" rx="6" transform="rotate(-20 362 102)" fill="#D91F32"/>
     <path d="M170 156 C190 124 230 106 272 108 L306 112" fill="none" stroke="url(#accent)" stroke-width="11" stroke-linecap="round"/>
     <path d="M94 286 C92 266 100 244 118 228" fill="none" stroke="#FFF" stroke-opacity=".4" stroke-width="5" stroke-linecap="round"/>
   </g>

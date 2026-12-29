@@ -2,12 +2,15 @@
   "name": "ZapatillaOutlet",
   "avoid": [],
   "domains": [],
-  "colors": ["#ff5a36"],
+  "colors": ["#c81e3a", "#1d4ed8", "#ffffff"],
   "palette": {
-    "bg": "#F7F4EC",
-    "dark": "#101114",
-    "accent": "#D9FF3F",
-    "accent-2": "#2B3BFF",
-    "accent-3": "#FF4D6D"
+    "bg": "#FFFFFF",
+    "surface-alt": "#EEF4FF",
+    "dark": "#0B1535",
+    "accent": "#C81E3A",
+    "accent-on-dark": "#FF8A96",
+    "accent-2": "#1D4ED8",
+    "accent-3": "#D91F32",
+    "accent-4": "#60A5FA"
   }
 }

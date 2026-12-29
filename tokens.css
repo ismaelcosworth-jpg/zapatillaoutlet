@@ -1,27 +1,28 @@
 :root {
   color-scheme: light;
 
-  --color-bg: #f7f4ec;
+  --color-bg: #ffffff;
   --color-surface: #ffffff;
-  --color-surface-alt: #efeade;
-  --color-dark: #101114;
-  --color-dark-2: #1b1e26;
-  --color-dark-edge: #050607;
-  --color-text: #101114;
-  --color-text-muted: #565a64;
-  --color-text-on-dark: #f7f4ec;
-  --color-text-muted-on-dark: #b9bbc3;
-  --color-border: #dcd6c8;
-  --color-border-input: #7a7e88;
-  --color-accent: #d9ff3f;
-  --color-on-accent: #101114;
-  --color-accent-edge: #98b51a;
-  --color-accent-edge-soft: #8fa91a;
-  --color-accent-2: #2b3bff;
+  --color-surface-alt: #eef4ff;
+  --color-dark: #0b1535;
+  --color-dark-2: #14224a;
+  --color-dark-edge: #050a1f;
+  --color-text: #0b1535;
+  --color-text-muted: #4b5670;
+  --color-text-on-dark: #ffffff;
+  --color-text-muted-on-dark: #b8c3de;
+  --color-border: #d8e1f2;
+  --color-border-input: #667392;
+  --color-accent: #c81e3a;
+  --color-on-accent: #ffffff;
+  --color-accent-edge: #9e1522;
+  --color-accent-edge-soft: #9e1522;
+  --color-accent-on-dark: #ff8a96;
+  --color-accent-2: #1d4ed8;
   --color-on-accent-2: #ffffff;
-  --color-accent-3: #ff4d6d;
-  --color-on-accent-3: #101114;
-  --color-accent-4: #ff8a3d;
+  --color-accent-3: #d91f32;
+  --color-on-accent-3: #ffffff;
+  --color-accent-4: #60a5fa;
   --color-danger: #c6262e;
   --color-success: #168052;
 
@@ -55,8 +56,8 @@
   --radius-pill: 999px;
 
   --shadow-card: 0 2px 0 rgba(255, 255, 255, 0.55) inset, 0 -6px 0 rgba(16, 17, 20, 0.08) inset, 0 18px 34px -18px rgba(16, 17, 20, 0.35);
-  --shadow-button: 0 2px 0 rgba(255, 255, 255, 0.6) inset, 0 -3px 0 rgba(16, 17, 20, 0.12) inset, 0 6px 0 #98b51a, 0 14px 24px -8px rgba(16, 17, 20, 0.45);
-  --shadow-button-dark: 0 2px 0 rgba(255, 255, 255, 0.18) inset, 0 -3px 0 rgba(0, 0, 0, 0.35) inset, 0 6px 0 #050607, 0 14px 24px -8px rgba(16, 17, 20, 0.55);
+  --shadow-button: 0 2px 0 rgba(255, 255, 255, 0.6) inset, 0 -3px 0 rgba(16, 17, 20, 0.12) inset, 0 6px 0 #9e1522, 0 14px 24px -8px rgba(16, 17, 20, 0.45);
+  --shadow-button-dark: 0 2px 0 rgba(255, 255, 255, 0.18) inset, 0 -3px 0 rgba(0, 0, 0, 0.35) inset, 0 6px 0 #050a1f, 0 14px 24px -8px rgba(16, 17, 20, 0.55);
   --shadow-pop: 0 24px 60px -24px rgba(16, 17, 20, 0.55);
 
   --social-facebook: #1877f2;
